@@ -10,8 +10,8 @@ import os
 import stat
 
 GREETING = (
-    "This is Mochi. I can't come to the phone \u2014 I'm busy pushing "
-    "your glass off the shelf. Leave a message. Or don't."
+    "You've reached Mochi. I can't come to the phone, I'm busy "
+    "pushing the glass off the shelf. Leave a message. Or don't."
 )
 
 OUT_DIR = "/output"
